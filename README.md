@@ -1,3 +1,6 @@
+Here is your updated **`README.md`** matched to your new repository link (`[https://github.com/mrduckystarytoffcial/AetherVoice-AI](https://github.com/mrduckystarytoffcial/AetherVoice-AI)`) so you can copy and paste it straight into GitHub:
+
+```markdown
 # 🎙️ AetherVoice AI — Multilingual Windows Desktop Voice Assistant
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python)
@@ -7,7 +10,7 @@
 
 **AetherVoice AI** is a background desktop AI voice agent built in Python that wakes up on a **Triple-Spacebar hotkey**, speaks with a natural **Neural Male Voice**, switches seamlessly between **English, Hindi, Urdu, Spanish, and Arabic**, searches Google/YouTube, opens PC applications, and locates local files by voice.
 
-Developed by **Rana Abdullah Javed**.
+Developed by **Rana Abdullah Javaid**.
 
 ---
 
@@ -22,7 +25,48 @@ Developed by **Rana Abdullah Javed**.
 
 ## 🚀 Quick Start
 
-1. **Clone the repository:**
+1. **Clone or download the repository:**
    ```bash
-   git clone [https://github.com/mrduckystarytoffcial/aether-voice-assistant.git](https://github.com/mrduckystarytoffcial/aether-voice-assistant.git)
-   cd aether-voice-assistant
+   git clone [https://github.com/mrduckystarytoffcial/AetherVoice-AI.git](https://github.com/mrduckystarytoffcial/AetherVoice-AI.git)
+   cd AetherVoice-AI
+
+```
+
+2. **Install dependencies:**
+```bash
+pip install -r requirements.txt
+
+```
+
+
+3. **Start the background assistant:**
+```bash
+python assistant.py
+
+```
+
+
+4. **Activate by Hotkey:**
+Press the **`Spacebar` 3 times quickly** anywhere on your PC and speak your command!
+
+---
+
+## 💬 Example Voice Commands
+
+| Voice Command | Action |
+| --- | --- |
+| *"Switch to Hindi"* | Switches voice & recognition to Hindi (`hi-IN-MadhurNeural`) |
+| *"Switch to English"* | Switches voice & recognition back to English (`en-US-ChristopherNeural`) |
+| *"Search YouTube for Minecraft shaders"* | Opens YouTube search results in your default browser |
+| *"Open Google"* / *"Search Google for..."* | Opens Google or runs a direct Google search |
+| *"Open VS Code"* / *"Open Chrome"* | Launches the desktop application |
+| *"Open file budget"* | Searches Desktop/Documents/Downloads for `budget` and opens it |
+
+---
+
+## 👨‍💻 Author
+
+**Rana Abdullah Javaid** — Full-Stack Web Developer, Cloud Infrastructure Engineer, Bot & AI Desktop Developer.
+
+
+
