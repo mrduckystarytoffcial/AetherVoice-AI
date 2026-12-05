@@ -1,6 +1,3 @@
-Here is your updated **`README.md`** matched to your new repository link (`[https://github.com/mrduckystarytoffcial/AetherVoice-AI](https://github.com/mrduckystarytoffcial/AetherVoice-AI)`) so you can copy and paste it straight into GitHub:
-
-```markdown
 # 🎙️ AetherVoice AI — Multilingual Windows Desktop Voice Assistant
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python)
